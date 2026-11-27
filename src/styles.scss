@@ -28,7 +28,10 @@ body {
 
 main {
   flex: 1;
+  max-width: var(--max-width);
+  margin: 0 auto;
 }
+
 a { color: var(--color-accent); text-decoration: none; }
 
 .fiche {
@@ -43,10 +46,11 @@ a { color: var(--color-accent); text-decoration: none; }
     flex-direction: column;
     width: 60%;
     border-right: 2px solid #e8eaf0;
-
   }
 
   .illustration {
-
+    img {
+      width: 100%;
+    }
   }
 }
