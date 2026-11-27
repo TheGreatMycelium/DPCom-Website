@@ -15,14 +15,11 @@
     }
 }
 
-section {
+.projets {
     display: flex;
     flex-direction: column;
     padding: 0 10rem;
     gap: 2rem;
-
-    .fiche {
-    }
 }
 
 h2 {

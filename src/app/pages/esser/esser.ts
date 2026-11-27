@@ -4,6 +4,20 @@ import { Component } from '@angular/core';
   imports: [],
   selector: 'app-esser',
   styleUrl: './esser.scss',
-  template:`Oui`,
+  template:`
+    <section>
+      <div class="esser_resume">
+        <h1>Exclusivité Esser</h1>
+        <p>Résumé sur ESSER</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="esser_materiel">
+        <h1>Le materiel d'Esser</h1>
+        <p>Zone d'exposition du materiel esser, spécificité, avantages etc</p>
+      </div>
+    </section>
+  `,
 })
 export class Esser {}

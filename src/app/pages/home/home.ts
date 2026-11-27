@@ -13,49 +13,53 @@ import { Component } from '@angular/core';
     </section>
 
     <section>
-      <h2>Les grands projets en cours</h2>
-      <article class="fiche">
-        <div class="description">
-          <h3>Centre commercial ...</h3>
-          <p>Description du lieu, nature des travaux</p>
-        </div>
-        <div class="illustration">
-          <span>image</span>
-        </div>
-      </article>
+      <div class="projets">
+        <h2>Les grands projets en cours</h2>
+        <article class="fiche">
+          <div class="description">
+            <h3>Centre commercial ...</h3>
+            <p>Description du lieu, nature des travaux</p>
+          </div>
+          <div class="illustration">
+            <span>image</span>
+          </div>
+        </article>
 
-      <article class="fiche">
-        <div class="description">
-          <h3>Clinique X</h3>
-          <p>Description du lieu, nature des travaux</p>
-        </div>
-        <div class="illustration">
-          <span>image</span>
-        </div>
-      </article>
+        <article class="fiche">
+          <div class="description">
+            <h3>Clinique X</h3>
+            <p>Description du lieu, nature des travaux</p>
+          </div>
+          <div class="illustration">
+            <span>image</span>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section>
-      <h2>Nos clients importants</h2>
-      <article class="fiche">
-        <div class="description">
-          <h3>Hotel StTrop</h3>
-          <p>Description du lieu, nature des travaux</p>
-        </div>
-        <div class="illustration">
-          <span>image et/ou site officiel</span>
-        </div>
-      </article>
+      <div class="projets">
+        <h2>Nos clients importants</h2>
+        <article class="fiche">
+          <div class="description">
+            <h3>Hotel StTrop</h3>
+            <p>Description du lieu, nature des travaux</p>
+          </div>
+          <div class="illustration">
+            <span>image et/ou site officiel</span>
+          </div>
+        </article>
 
-      <article class="fiche">
-        <div class="description">
-          <h3>Grand Var</h3>
-          <p>Description du lieu, nature des travaux</p>
-        </div>
-        <div class="illustration">
-          <span>image et/ou site officiel</span>
-        </div>
-      </article>
+        <article class="fiche">
+          <div class="description">
+            <h3>Grand Var</h3>
+            <p>Description du lieu, nature des travaux</p>
+          </div>
+          <div class="illustration">
+            <span>image et/ou site officiel</span>
+          </div>
+        </article>
+      </div>
     </section>
   `,
 })
