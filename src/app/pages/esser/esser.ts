@@ -4,6 +4,6 @@ import { Component } from '@angular/core';
   imports: [],
   selector: 'app-esser',
   styleUrl: './esser.scss',
-  templateUrl: './esser.html',
+  template:`Oui`,
 })
 export class Esser {}

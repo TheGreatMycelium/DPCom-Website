@@ -4,6 +4,6 @@ import { Component } from '@angular/core';
   imports: [],
   selector: 'app-ssi',
   styleUrl: './ssi.scss',
-  templateUrl: './ssi.html',
+  template:`Oui`,
 })
 export class Ssi {}

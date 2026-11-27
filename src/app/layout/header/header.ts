@@ -1,5 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+import { NAV_LINKS } from '../../data/navigation';
+import { SITE } from '../../data/site';
 
 @Component({
   imports: [RouterLink, RouterLinkActive],
@@ -18,9 +20,6 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
   styleUrl: './header.scss',
 })
 export class Header {
-  links = [
-    { path: '/', label: 'Accueil' },
-    { path: '/ssi', label: 'SSI' },
-    { path: '/esser', label: 'ESSER' },
-  ]
+  links = NAV_LINKS;
+  siteName = SITE.name;
 }
