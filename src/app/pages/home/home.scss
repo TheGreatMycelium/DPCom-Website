@@ -14,3 +14,17 @@
         margin-top: -1rem;
     }
 }
+
+section {
+    display: flex;
+    flex-direction: column;
+    padding: 0 10rem;
+    gap: 2rem;
+
+    .fiche {
+    }
+}
+
+h2 {
+    font-size: 2rem;
+}

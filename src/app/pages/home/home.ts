@@ -8,8 +8,54 @@ import { Component } from '@angular/core';
     <section>
       <div class="hero">
         <h1>L'expert SSI de la région PACA</h1>
-        <h3>Depuis 2014</h3>
+        <h3>Depuis 2017</h3>
       </div>
+    </section>
+
+    <section>
+      <h2>Les grands projets en cours</h2>
+      <article class="fiche">
+        <div class="description">
+          <h3>Centre commercial ...</h3>
+          <p>Description du lieu, nature des travaux</p>
+        </div>
+        <div class="illustration">
+          <span>image</span>
+        </div>
+      </article>
+
+      <article class="fiche">
+        <div class="description">
+          <h3>Clinique X</h3>
+          <p>Description du lieu, nature des travaux</p>
+        </div>
+        <div class="illustration">
+          <span>image</span>
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <h2>Nos clients importants</h2>
+      <article class="fiche">
+        <div class="description">
+          <h3>Hotel StTrop</h3>
+          <p>Description du lieu, nature des travaux</p>
+        </div>
+        <div class="illustration">
+          <span>image et/ou site officiel</span>
+        </div>
+      </article>
+
+      <article class="fiche">
+        <div class="description">
+          <h3>Grand Var</h3>
+          <p>Description du lieu, nature des travaux</p>
+        </div>
+        <div class="illustration">
+          <span>image et/ou site officiel</span>
+        </div>
+      </article>
     </section>
   `,
 })
