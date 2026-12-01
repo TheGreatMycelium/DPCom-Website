@@ -15,7 +15,7 @@ import { Component } from '@angular/core';
     <section>
       <div class="esser_materiel">
         <h1>Le materiel d'Esser</h1>
-        <p>Zone d'exposition du materiel esser, spécificité, avantages etc</p>
+        <p>Zone d'exposition du materiel esser, spécificités, avantages etc</p>
       </div>
     </section>
   `,

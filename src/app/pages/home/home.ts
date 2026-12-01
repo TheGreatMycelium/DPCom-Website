@@ -42,7 +42,7 @@ import { Component } from '@angular/core';
         <h2>Nos clients importants</h2>
         <article class="fiche">
           <div class="description">
-            <h3>Hotel StTrop</h3>
+            <h3>Hotel St Trop</h3>
             <p>Description du lieu, nature des travaux</p>
           </div>
           <div class="illustration">
